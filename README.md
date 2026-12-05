@@ -9,6 +9,7 @@
 ![Licencia](https://img.shields.io/github/license/Luis234513/legiondelmal)
 
 # 🦹‍♂️ La Legión del Mal - desde local
+### Subtitulo
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
