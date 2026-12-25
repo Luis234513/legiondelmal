@@ -6,3 +6,7 @@ Su lema más famoso es: «Un gran poder conlleva una gran responsabilidad». Aun
 ## Enemigos
 
 - Doctor Octupos
+
+# Estrenos
+
+- la 1
